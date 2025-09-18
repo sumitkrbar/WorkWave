@@ -46,6 +46,7 @@ Key Interfaces
   - Listens: `WorkspaceUpdated`, `NewMessageReceived`
 
 
+
 Folder Structure
 .
 ├── backend
